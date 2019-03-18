@@ -21,9 +21,11 @@ Provides summary statistics for a given cryptocurrency address.
 - **address**: cryptocurrency address (e.g., t1XBa17NfzHrCN8Kn6NtnVdXkGxpjoyZKPr)
 - **first_tx**: the first transaction the address has been involved in (e.g., "{height: 481827, tx_hash: 0xbae701eb8e4a552fff840ece1d84ffbcdfc6be650fcb351c921344c0041da4cd, timestamp: 1550216321}")
 - **last_tx**: the last transaction the address has been involved in (e.g., "{height: 481827, tx_hash: 0xbae701eb8e4a552fff840ece1d84ffbcdfc6be650fcb351c921344c0041da4cd, timestamp: 1550216321}")
-- **no_incoming_txs**: 
-- **no_outgoing_txs**:
-- **in_degree**:
-- **out_degree**:
-- **total_received**:
-- **total_spent**:
+- **no_incoming_txs**: the number of transactions using this address as input (e.g., 1)
+- **no_outgoing_txs**: the number of transactions using this address as output (e.g., 0)
+- **in_degree**: the number of incoming address graph edges
+- **out_degree**: the number of outgoing address graph edges
+- **total_received**: total amount of currency units received (e.g., "{satoshi: 73450000, eur: 2341.41, usd: 2644.98}")
+- **total_spent**: total amount of currency units spent ("{satoshi: 0, eur: 0, usd: 0}")
+
+Note: GraphSense stores cryptocurrency subunits for maintaining precision in computations. The field name "satoshi" is for legacy reasons.
