@@ -66,6 +66,16 @@ Opposite direction of *address_incoming_relations*
 
 # address_transactions
 
+The transactions an address was involved in either as input or output
+
+- **address_prefix**: first five characters of the address; used for internal dataset partitioning and lookup only (e.g., t1fB3)
+- **address**: the address (e.g., t1fB36H7W9f6aHqFwR2NdKYrzqo1dKK7GWf)
+- **height**: height of the block the transaction belongs to (e.g., 128680)
+- **tx_hash**: the transaction hash (e.g., 0x42229e12cdec6b13d704799533dc140784cf4d220780d32c93c2b302f24e7b1e)
+- **timestamp**: the transaction timestamp (e.g., 1496983505) 
+- **tx_index**: GraphSense internal transaction index
+- **value**: value (in cryptocurrency sub-units) assigned to an address (negativ if address was used input; positive if address was used as output)
+
 # cluster
 
 The set of addresses that can be linked to the same real-world entity b
