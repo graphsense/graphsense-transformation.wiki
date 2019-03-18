@@ -1,1 +1,0 @@
-Cassandra Output Tables
