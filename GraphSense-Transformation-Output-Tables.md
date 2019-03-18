@@ -68,6 +68,8 @@ Opposite direction of *address_incoming_relations*
 
 # cluster
 
+The set of addresses that can be linked to the same real-world entity b
+
 # cluster_addresses
 
 # cluster_incoming_relations
