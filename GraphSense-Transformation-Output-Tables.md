@@ -32,7 +32,7 @@ Note: GraphSense stores cryptocurrency subunits for maintaining precision in com
 
 # address_cluster
 
-Assigns an address to a cluster that is computed via the multiple-input heuristics
+The assignment of an address to a cluster computed via the multiple-input heuristics
 
 - **address_prefix**: first five characters of the address; used for internal dataset partitioning and lookup only (e.g., t1XBa)
 - **address**: cryptocurrency address (e.g., t1XBa17NfzHrCN8Kn6NtnVdXkGxpjoyZKPr)
