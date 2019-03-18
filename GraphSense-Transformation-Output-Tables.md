@@ -51,7 +51,7 @@ The set of weighted, directed edges between two addresses in the address graph.
 
 # address_outgoing_relations
 
-Opposite direction of *address_incoming_relations*
+Same as *address_incoming_relations* but opposite direction (src_address and dst_address switched)
 
 # address_tags
 
@@ -78,7 +78,18 @@ The transactions an address was involved in either as input or output
 
 # cluster
 
-The set of addresses that can be linked to the same real-world entity b
+Provides summary statistics for a given cryptocurrency address cluster.
+
+- **cluster**: GraphSense internal cluster identifier
+- **first_tx**: the first transaction an address of this cluster has been involved in
+- **last_tx**: the most recent transaction an address of this cluster had been involved in
+- **no_addresses**: the number of addresses in this cluster
+- **no_incoming_txs**: the number of transactions using cluster addresses as input
+- **no_outgoing_txs**: the number of transactions using cluster addresses as input
+- **in_degree**: the number of incoming cluster graph edges
+- **out_degree**: the number of incoming cluster graph edges
+- **total_received**: total amount of currency units received by the cluster
+- **total_spent**: total amount of currency units spent by the cluster
 
 # cluster_addresses
 
@@ -86,7 +97,7 @@ The set of addresses that can be linked to the same real-world entity b
 
 # cluster_outgoing_relations
 
-Opposite direction of *cluster_incoming_relations*
+Same as *cluster_incoming_relations* but opposite direction (src_cluster and dst_cluster switched)
 
 # cluster_tags
 
