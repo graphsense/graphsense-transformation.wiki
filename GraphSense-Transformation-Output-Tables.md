@@ -93,7 +93,22 @@ Provides summary statistics for a given cryptocurrency address cluster.
 
 # cluster_addresses
 
+Statistical summary of addresses contained in a cluster.
+
+- **cluster**: GraphSense internal cluster identifier
+- **address**: cryptocurrency address contained in a cluster
+- **first_tx**: the first transaction the address has been involved in
+- **last_tx**: the most recent transaction the address has been involved in
+- **no_incoming_txs**: the number of transactions using this address addresses as input
+- **no_outgoing_txs**: the number of transactions using this address addresses as output
+- **in_degree**: the number of incoming address graph edges
+- **out_degree** the number of outgoing address graph edges
+- **total_received**: total amount of currency units received by the cluster
+- **total_spent**: total amount of currency units spent by the cluster
+
 # cluster_incoming_relations
+
+This table follows the same structure as *address_incoming_relations* with src and dst nodes being cluster nodes instead of addresses.
 
 # cluster_outgoing_relations
 
@@ -101,3 +116,4 @@ Same as *cluster_incoming_relations* but opposite direction (src_cluster and dst
 
 # cluster_tags
 
+Same structure as address tags, with additional cluster identifiers for addresses
