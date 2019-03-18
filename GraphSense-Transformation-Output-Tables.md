@@ -55,6 +55,15 @@ Opposite direction of *address_incoming_relations*
 
 # address_tags
 
+- **address**: tagged cryptocurrency address (e.g., t1ZmpK4QFcvyQZ3ghTgSboBW8b4HgiZHQF9)
+- **tag**: the human-readable tag name (e.g., Internet Archive)
+- **source**: tag source (e.g., Internet Archive Web Site)
+- **source_uri**: tag source URI (e.g., https://archive.org/donate/cryptocurrency/)
+- **actor_category**: a field for categorizing the real-world actor behind an address (e.g., organization, exchange, miner, etc.)
+- **description**: a human-readable description (e.g., "Internet Archive Zcash address")
+- **tag_uri**: tag URI (e.g., https://archive.org/donate/cryptocurrency/)
+- **timestamp**: UNIX timestamp indicating when a tag has been created (e.g., 1552912648)
+
 # address_transactions
 
 # cluster
