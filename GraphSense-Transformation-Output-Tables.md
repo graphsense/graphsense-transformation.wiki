@@ -29,3 +29,43 @@ Provides summary statistics for a given cryptocurrency address.
 - **total_spent**: total amount of currency units spent ("{satoshi: 0, eur: 0, usd: 0}")
 
 Note: GraphSense stores cryptocurrency subunits for maintaining precision in computations. The field name "satoshi" is for legacy reasons.
+
+# address_cluster
+
+Assigns an address to a cluster that is computed via the multiple-input heuristics
+
+- **address_prefix**: first five characters of the address; used for internal dataset partitioning and lookup only (e.g., t1XBa)
+- **address**: cryptocurrency address (e.g., t1XBa17NfzHrCN8Kn6NtnVdXkGxpjoyZKPr)
+- **cluster**: GraphSense specific cluster id (e.g., 2993355)
+
+# address_incoming_relations
+
+The set of weighted, directed edges between two addresses in the address graph.
+
+- **dst_address_prefix**: first five characters of the address; used for internal dataset partitioning and lookup only (e.g., t1QZX)
+- **dst_address**: the destination node (address) of an edge (e.g., t1QZX18FLxsSTqzEuUNeApmcfrqVo3sBVjn)
+- **estimated_value**: the estimated flow of currency units from the source to the destination address (e.g., "{satoshi: 4137938, eur: 300.97, usd: 358.97}") 
+- **src_address**: the source node (address) of an edge (e.g., t1L872tHAgBEzn4a26i6trKf5Dr3RyvBdBV)
+- **no_transactions**: the number of transactions from *src_address* to *dst_address*
+- **src_properties**: a selection of statistical properties of the src_address (e.g., "{total_received: 191116171031804, total_spent: 182349215096398}")
+
+# address_outgoing_relations
+
+Opposite direction of *address_incoming_relations*
+
+# address_tags
+
+# address_transactions
+
+# cluster
+
+# cluster_addresses
+
+# cluster_incoming_relations
+
+# cluster_outgoing_relations
+
+Opposite direction of *cluster_incoming_relations*
+
+# cluster_tags
+
