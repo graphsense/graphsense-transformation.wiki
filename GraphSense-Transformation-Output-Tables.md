@@ -51,7 +51,7 @@ The set of weighted, directed edges between two addresses in the address graph.
 
 # address_outgoing_relations
 
-Same as `address_incoming_relations` but opposite direction (src_address and dst_address switched)
+Same as `address_incoming_relations` but opposite direction (`src_address` and `dst_address` switched)
 
 # address_tags
 
