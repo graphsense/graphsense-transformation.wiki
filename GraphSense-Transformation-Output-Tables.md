@@ -1,4 +1,4 @@
-The GraphSense transformation pipeline reads raw block data, which is ingested into Cassandra by the graphsense-blocksci component, and computes de-normalized views, which are again stored in Cassandra.
+The GraphSense transformation pipeline reads raw block data, which is ingested into Cassandra by the `graphsense-blocksci` component, and computes de-normalized views, which are again stored in Cassandra.
 
 This is a documentation of all generated output tables and fields.
 
@@ -19,14 +19,14 @@ Provides summary statistics for a given cryptocurrency address.
 
 - **address_prefix**: first five characters of the address; used for internal dataset partitioning and lookup only (e.g., t1XBa)
 - **address**: cryptocurrency address (e.g., t1XBa17NfzHrCN8Kn6NtnVdXkGxpjoyZKPr)
-- **first_tx**: the first transaction the address has been involved in (e.g., "{height: 481827, tx_hash: 0xbae701eb8e4a552fff840ece1d84ffbcdfc6be650fcb351c921344c0041da4cd, timestamp: 1550216321}")
-- **last_tx**: the last transaction the address has been involved in (e.g., "{height: 481827, tx_hash: 0xbae701eb8e4a552fff840ece1d84ffbcdfc6be650fcb351c921344c0041da4cd, timestamp: 1550216321}")
+- **first_tx**: the first transaction the address has been involved in (e.g., `"{height: 481827, tx_hash: 0xbae701eb8e4a552fff840ece1d84ffbcdfc6be650fcb351c921344c0041da4cd, timestamp: 1550216321}`")
+- **last_tx**: the last transaction the address has been involved in (e.g., "`{height: 481827, tx_hash: 0xbae701eb8e4a552fff840ece1d84ffbcdfc6be650fcb351c921344c0041da4cd, timestamp: 1550216321}`")
 - **no_incoming_txs**: the number of transactions using this address as input (e.g., 1)
 - **no_outgoing_txs**: the number of transactions using this address as output (e.g., 0)
 - **in_degree**: the number of incoming address graph edges
 - **out_degree**: the number of outgoing address graph edges
-- **total_received**: total amount of currency units received (e.g., "{satoshi: 73450000, eur: 2341.41, usd: 2644.98}")
-- **total_spent**: total amount of currency units spent ("{satoshi: 0, eur: 0, usd: 0}")
+- **total_received**: total amount of currency units received (e.g., `"{satoshi: 73450000, eur: 2341.41, usd: 2644.98}"`)
+- **total_spent**: total amount of currency units spent (`"{satoshi: 0, eur: 0, usd: 0}"`)
 
 Note: GraphSense stores cryptocurrency subunits for maintaining precision in computations. The field name "satoshi" is for legacy reasons.
 
@@ -44,14 +44,14 @@ The set of weighted, directed edges between two addresses in the address graph.
 
 - **dst_address_prefix**: first five characters of the address; used for internal dataset partitioning and lookup only (e.g., t1QZX)
 - **dst_address**: the destination node (address) of an edge (e.g., t1QZX18FLxsSTqzEuUNeApmcfrqVo3sBVjn)
-- **estimated_value**: the estimated flow of currency units from the source to the destination address (e.g., "{satoshi: 4137938, eur: 300.97, usd: 358.97}") 
+- **estimated_value**: the estimated flow of currency units from the source to the destination address (e.g., `"{satoshi: 4137938, eur: 300.97, usd: 358.97}"`) 
 - **src_address**: the source node (address) of an edge (e.g., t1L872tHAgBEzn4a26i6trKf5Dr3RyvBdBV)
-- **no_transactions**: the number of transactions from *src_address* to *dst_address*
-- **src_properties**: a selection of statistical properties of the src_address (e.g., "{total_received: 191116171031804, total_spent: 182349215096398}")
+- **no_transactions**: the number of transactions from `src_address` to `dst_address`
+- **src_properties**: a selection of statistical properties of the source address (e.g., `"{total_received: 191116171031804, total_spent: 182349215096398}"`)
 
 # address_outgoing_relations
 
-Same as *address_incoming_relations* but opposite direction (src_address and dst_address switched)
+Same as `address_incoming_relations` but opposite direction (src_address and dst_address switched)
 
 # address_tags
 
@@ -108,12 +108,12 @@ Statistical summary of addresses contained in a cluster.
 
 # cluster_incoming_relations
 
-This table follows the same structure as *address_incoming_relations* with src and dst nodes being cluster nodes instead of addresses.
+This table follows the same structure as `address_incoming_relations` with src and dst nodes being cluster nodes instead of addresses.
 
 # cluster_outgoing_relations
 
-Same as *cluster_incoming_relations* but opposite direction (src_cluster and dst_cluster switched)
+Same as `cluster_incoming_relations` but opposite direction (`src_cluster` and `dst_cluster` switched)
 
 # cluster_tags
 
-Same structure as address tags, with additional cluster identifiers for addresses
+Same structure as `address_tags`, with additional cluster identifiers for addresses
